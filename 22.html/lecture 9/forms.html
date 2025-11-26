@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            background-image: url(R.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+
+        }
+        div{
+            background-color: brown;
+            border-radius: 10px;
+            padding: 50px;
+            width: 400px;
+        }
+        label{ 
+            display: block;
+            margin-bottom: 10px;
+            margin-top: 10px;
+        }
+        input[type="text"], input
+        [type="Password"], input
+        [type="Email"], select,
+        textarea
+        
+
+    </style>
+</head>
+<body>
+    <form action="">
+        <h2>don't have an account? Want to join us?</h2>
+        <label for="name>Name:</label> 
+        <input type="text" placeholder="First name Last Name"><br>
+        <label for="Email"></label>
+        <input type="Email"><br>
+        <label for="Password">Password:</label>
+        <input type="Password"><br>
+        <select name="City" id="City">
+            <option value="Cities">select City</option>
+            <option value="Delhi">Delhi</option>
+            <option vaue="Mumbai">Mumbai</option>
+            <opton value="Pune">Pune</opton>
+        </select><br>
+        <label for="Address">Address:</label>
+        <textarea name="Address" id="Address" cols="30" rows="10"></textarea><br>
+        <label for="Gender">Gender:</label>
+        <input type="radio">Male
+        <input type="radio">Femail
+        <input type="radio">others <br>
+        <input type="submit" value="Submit form">
+        <input type="reset" value="Clear form">
+    </form>
+    
+</body>
+</html>
